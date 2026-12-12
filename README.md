@@ -29,8 +29,8 @@
 <p>
  <img align="right" width="350" src="/assets/dev.gif" alt="Coding gif" /><br/><br/><br/><br/><br/>
   
- ✌️ &emsp; Enjoy to do programming and sharing knowledge <br/><br/><br/>
- ❤️ &emsp;Love to writing code and learning new features<br/><br/><br/>
+ ✌️ &emsp; Enjoy programming and sharing knowledge <br/><br/><br/>
+ ❤️ &emsp;Love writing code and learning new features<br/><br/><br/>
  📧 &emsp;Reach me anytime: lumen@infignis.net<br/><br/>
 </p>
 
